@@ -521,7 +521,12 @@
         cursor: none;
       }
 
-
+    .cursor {
+        display: none;
+    }
+    body {
+        cursor: auto !important;
+    }
 
     .carousel {
         height: 550px;

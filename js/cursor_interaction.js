@@ -65,6 +65,12 @@ function updateCursor() {
 updateCursor();
 
 function handleMouseEnter(e) {
+	// Si el dispositivo no tiene ratón, no ejecutar
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+		// - (hover: hover): comprueba si el dispositivo permite pasar el ratón por encima de un elemento.
+		// - (pointer: fine): comprueba si tiene un puntero preciso, como un ratón.
+        return;
+    }
 	isStuck = true;
 	const targetBox = e.currentTarget.getBoundingClientRect();
 	let atributesBox = e.currentTarget.style;
