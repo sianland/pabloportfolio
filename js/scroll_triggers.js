@@ -9,7 +9,7 @@ gsap.to(".about-me-title-line", {
         start: "top 80%",
         end: "top 30%",
         scrub: true,
-        toogleActions: "restart none none none",
+        toggleActions: "restart none none none",
         // markers: {
         //     startColor: "purple",
         //     endColor: "red",
@@ -27,7 +27,7 @@ gsap.to(".about-me-buttons", {
         start: "top 80%",
         end: "top 30%",
         // scrub: true,
-        // toogleActions: "restart none none none",
+        // toggleActions: "restart none none none",
         // markers: {
         //     startColor: "purple",
         //     endColor: "red",
@@ -45,7 +45,7 @@ gsap.to(".logouser", {
         start: "top 90%",
         end: "top 40%",
         scrub: true,
-        toogleActions: "restart none none none",
+        toggleActions: "restart none none none",
         // markers: {
         //     startColor: "purple",
         //     endColor: "red",
@@ -64,7 +64,7 @@ gsap.to(".scrollabout", {
         start: "top 90%",
         end: "top 60%",
         scrub: true,
-        toogleActions: "restart none none none",
+        toggleActions: "restart none none none",
         // markers: {
         //     startColor: "purple",
         //     endColor: "red",
@@ -86,7 +86,7 @@ gsap.to(".scrollparrafo", {
         start: "top 90%",
         end: "top 10%",
         scrub: true,
-        toogleActions: "restart none none none",
+        toggleActions: "restart none none none",
         // markers: {
         //     startColor: "purple",
         //     endColor: "red",
@@ -111,7 +111,7 @@ gsap.to("#portfolio-title-text", {
         start: "top 90%",
         end: "top 50%",
         scrub: true,
-        toogleActions: "restart none none none",
+        toggleActions: "restart none none none",
         // markers: {
         //     startColor: "purple",
         //     endColor: "red",
@@ -129,7 +129,7 @@ gsap.to("#linea", {
         start: "top 90%",
         end: "top 50%",
         scrub: true,
-        toogleActions: "restart none none none",
+        toggleActions: "restart none none none",
         // markers: {
         //     startColor: "purple",
         //     endColor: "red",

@@ -25,9 +25,9 @@ name.addEventListener('invalid', function(e) {
 
     if (name.validity.valueMissing) {
       errorMessage = 'Campo requerido';
-    } else if (name.validity.tooLong) {
+    } else if (name.validity.togLong) {
       errorMessage = `Máximo ${name.maxLength} caracteres`;
-    } else if (name.validity.tooShort) {
+    } else if (name.validity.togShort) {
       errorMessage = `Mínimo ${name.minLength} caracteres`;
     }
 
@@ -52,9 +52,9 @@ lastname.addEventListener('invalid', function(e) {
 
     if (lastname.validity.valueMissing) {
       errorMessage = 'Campo requerido';
-    } else if (lastname.validity.tooLong) {
+    } else if (lastname.validity.togLong) {
       errorMessage = `Máximo ${lastname.maxLength} caracteres`;    
-    } else if (lastname.validity.tooShort) {
+    } else if (lastname.validity.togShort) {
       errorMessage = `Mínimo ${lastname.minLength} caracteres`;
     }
 
@@ -81,9 +81,9 @@ email.addEventListener('invalid', function(e) {
       errorMessage = 'Campo requerido';
     } else if (email.validity.typeMismatch) {
       errorMessage = `El patrón email no coincide`;    
-    } else if (email.validity.tooLong) {
+    } else if (email.validity.togLong) {
       errorMessage = `Demasiado largo, no válido`;    
-    } else if (email.validity.tooShort) {
+    } else if (email.validity.togShort) {
       errorMessage = `Demasiado corto, no válido`;
     } 
 
