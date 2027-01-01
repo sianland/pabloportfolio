@@ -1,16 +1,20 @@
 .carousel {
   height: 650px;
+  width: 100%;
+  max-width: 100%;
 }
 .carousel-cell {
   width: 100%;
   height: 100%;
-  margin-right: 10px;
+  margin-right: 0;
   background: transparent;
   border-radius: 5px;
   counter-increment: carousel-cell;
   display: flex;
   justify-content: center;
   align-items: center;
+  overflow: hidden;
+  min-width: 0;
 }
 .carousel-cell:before {
   display: block;
@@ -69,4 +73,20 @@
 background-color: transparent;
 color: white;
 }
+/* cosas añadidas */
+#portfolio-images {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
 
+#portfolio-images .flickity-viewport {
+    overflow: hidden;
+    width: 100%;
+}
+
+#portfolio-images img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
