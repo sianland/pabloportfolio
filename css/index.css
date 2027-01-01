@@ -171,10 +171,11 @@ p .text-second-title {margin-top: 100px;}
 }
 
 .transition {
-    transition: border-radius 0.2s ease-out 0s;
+    transition: border-radius 0.2s ease-out 0.1s,
+                background-color 0s ease-out 0s;
 }
 .transition-mini {
-    transition: all 0.2s ease-out 0.1s;
+    transition: all 0s ease-out 0s;
 }
 .mini-gris {
     background-color: var(--colortext3);
@@ -183,7 +184,7 @@ p .text-second-title {margin-top: 100px;}
     color: var(--colortext3);
 }
 .transiciontext {
-    transition: color 0.3s ease-out 0.3s;
+    transition: color 0.1s ease-out 0s;
 }
 
 #index-profile-content > p {margin: 3px;}

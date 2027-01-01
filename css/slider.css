@@ -73,7 +73,7 @@
 background-color: transparent;
 color: white;
 }
-/* cosas añadidas */
+/* cosas añadidas para no causar desbordamiento con flickity en el carrusel */
 #portfolio-images {
     width: 100%;
     max-width: 100%;
