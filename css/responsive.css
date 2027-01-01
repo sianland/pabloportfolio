@@ -388,7 +388,7 @@
 
 /*-------------------------- SD Standard Definition 640 x 480 píxeles ---------------------------------------------------------------------------*/
 
-@media screen and (max-width:670px) {
+@media (max-width:670px) {
 
     /* portfolio.html -------*/
     #container-portfolio {
