@@ -388,7 +388,7 @@
 
 /*-------------------------- SD Standard Definition 640 x 480 píxeles ---------------------------------------------------------------------------*/
 
-@media (max-width:670px) {
+@media screen and (max-width:670px) {
 
     /* portfolio.html -------*/
     #container-portfolio {
@@ -437,7 +437,7 @@
       nav {
         z-index: 100;
       }
-      #nav ul {
+      nav ul {
         padding: 0px;
         z-index: 100;
         display: flex;
