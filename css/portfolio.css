@@ -1,0 +1,56 @@
+#container-portfolio {
+    display: grid;
+    grid-template-columns: 0.3fr 1fr 0.3fr;
+    grid-template-rows: auto;
+}
+header {
+    background: linear-gradient(20deg, var(--darkcolor), var(--darkercolor));
+    margin-bottom: 30px;
+    padding: 30px;
+}
+h1 {
+    text-align: center;
+    font-size: 2em;
+    font-weight: bolder;
+    background: -webkit-linear-gradient(70deg, var(--blue), var(--darkblue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 5px;
+}
+.parrafo {
+    color: var(--ligthcolor);
+    text-align: center;
+    font-size: 1em;
+}
+#tabla {
+    grid-area: 1/2/2/3;
+    margin-bottom: 30px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 1em;
+    overflow: hidden;
+    color: var(--ligthcolor);
+    text-align: center;
+}
+td, th {
+    padding: 10px;
+}
+td {
+    background: var(--colortext1);
+}
+td:first-child {
+    padding: 25px;
+    background: var(--darkcolor);
+}
+tr > .titulostabla {
+    background: var(--secondarydarkercolor);
+}
+.images {
+    width: 300px;
+}
+.espaciovacio {
+    background: var(--darkcolor);
+    padding: 20px;
+}

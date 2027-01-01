@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Contact - Pablo Graphic Designer & Web Developer</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.1/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/cursor.css">
+    <link rel="stylesheet" href="css/slider.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>body {cursor: none;}</style>
+</head>
+<body>
+    
+    <script src="js/cursor_interaction.js" defer></script>
+
+    <div class="cursor cursor--large"></div>
+    <div class="cursor cursor--small"></div>
+
+    <!-- NAV -->
+    <nav id="navSticky" class="sticky">
+        <div><img id="logotipo" src="img/P_logo-11.png" alt="logotipo"></div>
+        <div id="menu">
+            <ul>
+                <li><a href="index.html" title="home">home</a></li>
+                <li><a href="portfolio.html" title="portfolio" >portfolio</a></li>
+                <li><a href="blog.html" title="blog" >blog</a></li>
+                <li><a href="contacto.html" title="contact me">contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <nav id="nav">
+        <button class="nav-icon" id="nav-icon"><span></span></button>
+        <ul>
+            <li><a href="index.html" title="home">home</a></li>
+            <li><a href="portfolio.html" title="portfolio">portfolio</a></li>
+            <li><a href="blog.html" title="blog">blog</a></li>
+            <li><a href="contacto.html" title="contact me">contacto</a></li>
+        </ul>
+    </nav>
+
+    <script src="js/menu_desplegable.js" defer></script>
+
+    <!-- HEADER -->
+    <header>
+        <h1>CONTACTO</h1>
+        <p class="parrafo">Ponte en contacto conmigo</p>
+    </header>
+    <div id="container-contact">
+        <div class="banda"></div>
+        <div id="formulario">
+            <!-- <form action="contacto.php" method="post"> -->
+            <form action="" method="post">
+                <div id="inputnombre">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" 
+                                                minlength="3" 
+                                                maxlength="20" 
+                                                required>
+                    <span></span>
+                </div>
+
+                <div id="inputapellido">
+                    <label for="lastname">Apellidos:</label>
+                    <input type="text" id="lastname" name="lastname" 
+                                                minlength="3" 
+                                                maxlength="50" 
+                                                required>
+                    <span></span>
+                </div>
+
+                <div id="inputemail">                             
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" 
+                                                minlength="7" 
+                                                maxlength="50" 
+                                                required>
+                    <span></span>
+                </div>
+
+                <div id="inputdni">                              
+                    <label for="dni">DNI:</label>
+                    <input type="text" id="dni" name="dni" 
+                                                pattern="[0-9]{8}[a-zA-Z]"
+                                                required>
+                    <span></span>
+                </div>
+
+                <div id="grupo">
+                    <div id="inputedad">
+                        <label for="age">Edad:</label>
+                        <input type="number" id="age" name="age"
+                                                    min="18" 
+                                                    max="99"
+                                                    required>
+                        <span></span>
+                    </div>
+
+                    <div  id="inputgenero">
+                        <label for="genre">Género:</label>
+                        <select name="genre" id="genre" required>
+                            <option value="">Selecciona opcion</option>
+                            <option value="mujer">Mujer</option>
+                            <option value="hombre">Hombre</option>
+                            <option value="nobin">No binario</option>
+                        </select>
+                        <span></span>               
+                    </div>
+
+                    <div>
+                        <p>Servicio a contratar:</p>
+                        <div>
+                            <div><input type="radio" id="servicio1" name="servicio" value="coder"><label for="servicio1">Desarrollo web</label></div>                   
+                            <div><input type="radio" id="servicio2" name="servicio" value="designer"><label for="servicio2">Diseñador gráfico</label></div>                    
+                            <div><input type="radio" id="servicio3" name="servicio" value="both"><label for="servicio3">Ambos</label></div>                        
+                        </div>
+                        <span></span>
+                    </div>
+                </div>  
+                
+                
+                <div>
+                    <label for="coments">Comentarios:</label>
+                    <textarea name="coments" id="coments"
+                                            maxlength="255" 
+                                            cols="25" 
+                                            rows="8" 
+                                            placeholder="Escribe aquí los motivos del contacto"></textarea>
+                </div>
+
+                <div id="contratado">
+                    <div class="border-abajo"><input type="checkbox" id="checkbox" name="checkbox">
+                    <label for="checkbox">¿Ya me habías contratado antes?</label></div>
+                </div>
+
+                <div id="botones">
+                    <div>
+                        <button type="submit" name="submit">Enviar</button>
+                        <button type="reset" name="reset">Borrar</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="banda"></div>
+    </div>
+    <script src="js/validaciones.js" defer></script>
+
+    <!-- FOOTER -->
+    <footer>
+        <p style="margin-bottom:2px;">¡Sígueme en las redes!</p>
+        <ul>
+            <li><a class="instagram" href="https://www.instagram.com/pablo_sianland/" title="instagram" target="_blank"><img src="img/logotipo-de-instagram.png" alt="instagram"></a></li>
+            <li><a class="behance" href="https://www.behance.net/pablonicieza" title="behance" target="_blank"><img src="img/behance.png" alt="behance"></a></li>
+        </ul>
+        <p> ©ALL RIGHTS RESERVED </p>
+    </footer>
+</body>
+</html>

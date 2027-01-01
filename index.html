@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pablo Graphic Designer & Web Developer</title>
+    <meta name="description" content="Portfolio de Pablo Fernández Nicieza, diseñador gráfico y desarrollador web">
+    <meta name=”keywords” content="Pablo, Pablo Fernández, Nicieza, diseñador gráfico, desarrollador web, diseño, web">
+    <meta name="Author" content="Pablo Fernández Nicieza">
+    <meta name="Locality" content="Girona, Girona, España, europe">
+    <meta name="category" content="Spanish, Portfolio, Proyectos, Diseño Web, Diseño gráfico">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.1/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/cursor.css">
+    <link rel="stylesheet" href="css/slider.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        html {scroll-behavior: smooth;}
+        body {cursor: none;} 
+    </style>
+
+    
+</head>
+<body>
+    <script src="js/colores_dinamicos.js" defer></script>
+    <script src="js/cursor_interaction.js" defer></script>
+
+    <div class="cursor cursor--large"></div>
+    <div class="cursor cursor--small"></div>
+
+    <!-- NAV -->
+    <nav id="navSticky" class="sticky">
+        <div><img id="logotipo" src="img/P_logo-11.png" alt="logotipo"></div>
+        <div id="menu">
+            <ul>
+                <li><a href="index.html" title="home">home</a></li>
+                <li><a href="portfolio.html" title="portfolio" >portfolio</a></li>
+                <li><a href="blog.html" title="blog" >blog</a></li>
+                <li><a href="contacto.html" title="contact me">contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <nav id="nav">
+        <button class="nav-icon" id="nav-icon"><span></span></button>
+        <ul>
+            <li><a href="index.html" title="home">home</a></li>
+            <li><a href="portfolio.html" title="portfolio">portfolio</a></li>
+            <li><a href="blog.html" title="blog">blog</a></li>
+            <li><a href="contacto.html" title="contact me">contacto</a></li>
+        </ul>
+    </nav>
+
+    <script src="js/menu_desplegable.js" defer></script>
+    
+    <div id="container">
+        <div id="index-container">
+            <div id="index">
+                <div id="index-menu">
+                    <div onclick="location.href='#about-me-scroll';" id="index-menu-about" class="index-titles transition cursoragranda">
+                        <div class="minis transition-mini about-mini"></div><p class="transiciontext">Sobre mí</p>
+                    </div>
+                    <div onclick="location.href='#clients';" id="index-menu-clients" class="index-titles transition cursoragranda">
+                        <div class="minis transition-mini clients-mini"></div><p class="transiciontext">clientes</p>
+                    </div>
+                    <div onclick="location.href='#about-me-scroll';" id="index-menu-coder" class="index-titles transition cursoragranda">
+                        <div class="minis transition-mini coder-mini"></div><p class="transiciontext">coder</p>
+                    </div>
+                    <div onclick="location.href='#about-me-scroll';" id="index-menu-designer" class="index-titles transition cursoragranda">
+                        <div class="minis transition-mini designer-mini"></div><p class="transiciontext">diseñador</p>
+                    </div>
+                    <div onclick="location.href='#portfolio-scroll';" id="index-menu-cv" class="index-titles transition cursoragranda">
+                        <div class="minis transition-mini cv-mini"></div><p class="transiciontext">portfolio</p>
+                    </div>
+                    <div onclick="location.href='blog.php';" id="index-menu-blog" class="index-titles transition cursoragranda">
+                        <div class="minis transition-mini blog-mini"></div><p class="transiciontext">blog</p>
+                    </div>
+                </div>
+
+                <script src="js/botones_about.js"></script>
+
+                <div id="index-profile">
+                        <div id="index-profile-content">
+                            <p class="text-second-title index-profile">hello</p>
+                            <h1 class="text-first-title index-profile">I'm Pablo</h1>
+                            <h2 class="text-third-title index-profile">Graphic Designer &<br>Web Developer</h2>
+                            <a class="button-hireme cursoragranda" href="contacto.php" title="hire me">contáctame</a>    
+                        </div>
+                        <div id="fotoportada">
+                            <img class="imagenportada" src="img/imagen_background.png" alt="foto_perfil">
+                            
+                        </div>
+                </div>
+                
+            </div>
+            <div id="about-me-scroll"></div>
+            
+            <div id="about-me">
+                <div id="about-me-title">
+                    <img class="logos logouser" src="img/usuarioblanc.png" alt="logousuario">
+                    <p class="titles titlebig scrollabout">Un<br>poco<br>sobre<br>mi</p>
+                    <p class="titles titlemini">Un poco<br>sobre mi</p>
+                    <div class="about-me-title-line"></div>
+                </div>
+                
+                <div id="about-me-text">
+                    <p class="scrollparrafo">Curioso e interesado por las nuevas tecnologias, por cómo se desarrollan desde una prespectiva innnovadora y creativa. El deporte me ha enseñado que la dedicación prevalece de lo innato, así siempre no he dejado de hacer aquello que me gusta pese a su dificultad.<br><br>
+                        A lo largo de los años, la motivación de crear formas, estilos y efectos me ha ayudado a interesarme por el diseño gráfico y la programación. <br><br>
+                        A partir de aquí, cuento con mi espíritu creativo para poder transmitir aquellas emociones que ayuden a cumplir el objetivo y, además, expresar ideas y sensaciones a través del lenguaje del arte.</p>
+                    <div class="about-me-buttons">
+                        <button class="button-designer">Como diseñador</button>
+                        <button class="button-aboutme" >Sobre mi</button>
+                        <button class="button-coder">Como codificador</button>
+                    </div>
+                    
+                </div>
+
+                <script src="js/estilos_about_designer_coder.js" defer></script>
+
+                <span id="portfolio-scroll"></span>
+            </div>
+
+            <div id="portfolio">
+                <div id="portfolio-title">
+                    <div id="portfolio-title-text">
+                        <p>MI PORTFOLIO</p>
+                    </div>
+                    <div id="linea"></div>
+                </div>
+                <div id="portfolio-images">
+                    <div class="carousel" data-flickity>
+                        <div class="carousel-cell"><a href="portfolio.php"><img class="imagenes" src="img/Los_Tapas72ppp.jpg" alt="tapas"></a></div>
+                        <div class="carousel-cell"><a href="portfolio.php"><img class="imagenes" src="img/Helado72ppp-01.jpg" alt="helado"></a></div>
+                        <div class="carousel-cell"><a href="portfolio.php"><img class="imagenes" src="img/Chess72ppp.jpg" alt="chess"></a></div>
+                        <div class="carousel-cell"><a href="portfolio.php"><img class="imagenes" src="img/Paisaje.jpg" alt="paisaje"></a></div>
+                        <div class="carousel-cell"><a href="portfolio.php"><img class="imagenes" src="img/Squid_Game72ppp.jpg" alt="squidgames"></a></div>
+                      </div>
+                </div>
+            </div>
+        
+            
+            <div id="clients">
+                <div id="clients-info">
+                    <div id="clients-slider">
+                        <img id="client-image" src="img/satisfied_client2.jpg" alt="usuario satisfecho">
+                    </div>
+                    <p id="client-name"><strong>Esrec</strong><br><br>
+                    ¡Todo un profesional! Me ha dado ideas para que mi empresa tenga la esencia que quiero, 
+                    y su trabajo ha dado resultados y ahora tengo más ventas y vivo en la playa</p>
+                </div>
+                <div id="clients-title">
+                    <p class="titles titlebig">Algunos<br>de<br>mis<br>clientes</p>
+                    <p class="titles titlemini">Algunos de<br>mis clientes</p>
+                    <img class="logos logouser" src="img/customerblanc.png" alt="clients">
+                    <div class="clients-title-line"></div>
+                </div>
+            </div>
+        </div>
+
+       <!-- FOOTER -->
+        <footer>
+            <p style="margin-bottom:2px;">¡Sígueme en las redes!</p>
+            <ul>
+                <li><a class="instagram" href="https://www.instagram.com/pablo_sianland/" title="instagram" target="_blank"><img src="img/logotipo-de-instagram.png" alt="instagram"></a></li>
+                <li><a class="behance" href="https://www.behance.net/pablonicieza" title="behance" target="_blank"><img src="img/behance.png" alt="behance"></a></li>
+            </ul>
+            <p> ©ALL RIGHTS RESERVED </p>
+        </footer>
+
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/scroll_triggers.js"></script>
+    
+    
+</body>
+</html>

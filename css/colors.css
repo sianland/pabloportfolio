@@ -1,0 +1,127 @@
+
+:root {
+        --blue: #3FA8F4;
+        --darkblue: #0061a6;
+        --orange: #FF921E;
+        --darkorange: #d26d01;
+        --red: #FF1D25;
+        --darkred: #930005;
+        --green: #7AC843;
+        --darkgreen: #43900b;
+        --yellow: #fff45f;
+        --darkyellow: #cbbe0b;
+        --purple: #FF00FF;
+        --darkpurple: #820082;
+
+        --darkcolor:rgb(35, 35, 35);
+        --darkercolor:rgb(13, 13, 13);
+        --ligthcolor:#F1F1F1;
+
+        --colortext1:#626262;
+        --colortext2:#ababab;
+        --colortext3:#7a7a7a;
+
+        --shadowdark:2px 2px 9px rgb(13, 13, 13);
+        --shadowligth:2px 2px 9px rgb(227, 227, 227);
+
+        --primarycolor:#3FA8F4;
+        --primarydarkercolor:#0061a6;
+        --secondarycolor:#FF921E;
+        --secondarydarkercolor:#d26d01;
+}
+
+body {background: linear-gradient(70deg, var(--darkcolor), var(--darkercolor));}
+
+hr {
+    border-color: var(--darkorange);
+}
+
+
+
+nav, footer, a {color: var(--colortext2);}
+
+nav, #about-me-text, #portfolio-images, #clients-info, footer {
+    background: var(--darkcolor);
+    box-shadow: var(--shadowdark);
+}
+.dark {
+    color: var(--darkcolor);
+}
+
+.titles, .index-titles {
+    color: var(--ligthcolor);
+}
+.button-hireme, .button-designer, .button-coder, .button-aboutme {
+    transition: background-color 1s;
+    background: var(--darkblue);
+    color: #F1F1F1;
+}
+
+
+
+
+/*--------------------- index ------------------------------------------------------ */
+
+.text-first-title  {
+    color: var(--ligthcolor);
+}
+
+.text-second-title {
+    background: -webkit-linear-gradient(70deg, var(--secondarycolor) 0%,  var(--secondarydarkercolor) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.text-third-title  {color: var(--colortext2);}
+
+#index-menu-about    {background: linear-gradient(70deg, var(--blue), var(--darkblue));}
+#index-menu-clients  {background: linear-gradient(70deg, var(--orange), var(--darkorange));}
+#index-menu-coder    {background: linear-gradient(70deg, var(--red), var(--darkred));}
+#index-menu-designer {background: linear-gradient(70deg, var(--green), var(--darkgreen));}
+#index-menu-cv       {background: linear-gradient(70deg, var(--yellow), var(--darkyellow));}
+#index-menu-blog     {background: linear-gradient(70deg, var(--purple), var(--darkpurple));}
+
+/* ------------------- about me -------------------------------------------------- */
+
+#about-me-title {
+    transition: background-color 1s;
+    background: linear-gradient(70deg, var(--primarycolor), var(--primarydarkercolor));
+}
+.about-me-title-line {
+    border: 1px solid var(--primarycolor);
+}
+#about-me-text > p {
+    color: var(--colortext2);
+    /* color: #F1F1F1; */
+}
+
+/* ------------------- portfolio ---------------------- */
+
+#portfolio-title-square {
+    border: 1px solid #FF1D25;
+}
+#portfolio-title-circle {
+    border: 1px solid #7AC843;
+}
+#portfolio-title-text > p {
+    color: var(--colortext1);
+}
+
+/*------------------- clients ---------------------- */
+
+#client-image {
+    background-color: #FF921E;
+}
+.clients-arrow {
+    color: #FF921E;
+    border: 1px solid #FF921E;
+}
+#clients-title {
+    background: linear-gradient(70deg, var(--orange), var(--darkorange));
+}
+.clients-title-line {
+    border: 1px solid #FF921E;
+}
+#clients-info > p {
+    color: var(--colortext2);
+}
+

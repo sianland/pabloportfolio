@@ -1,0 +1,104 @@
+body {
+    background: var(--ligthcolor);
+}
+label:hover, input:hover, textarea:hover, select:hover, option:hover {
+    cursor: none;
+}
+header {
+    background: linear-gradient(20deg, var(--darkcolor), var(--darkercolor));
+    margin-bottom: 30px;
+    padding: 30px;
+}
+h1 {
+    text-align: center;
+    font-size: 2em;
+    font-weight: bolder;
+    background: -webkit-linear-gradient(70deg, var(--blue), var(--darkblue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 5px;
+}
+.parrafo {
+    color: var(--ligthcolor);
+    text-align: center;
+    font-size: 1em;
+}
+#container-contact {
+    color: var(--darkcolor);
+    display: grid;
+    grid-template-columns: 1fr 500px 1fr;
+    grid-template-rows: 850px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+}
+#inputnombre,#inputapellido,#inputemail, #inputdni, #grupo, #contratado, #botones {
+    margin: 10px;
+}
+#contratado {
+    grid-area: 4/1/4/3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#botones {
+    grid-area: 5/1/6/3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+form > div {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    margin-top: 30px;
+    font-weight: bolder;
+}
+input, select {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+[type="radio"] {
+    margin-left: 15px;
+}
+textarea {
+    border-color: var(--ligthcolor);
+    margin-bottom: 30px;
+}
+[type="submit"], [type="reset"] {
+    padding: 10px;
+    border-radius: 10px;
+    color: var(--ligthcolor);
+    background: var(--darkcolor);
+}
+[type="submit"]:hover, [type="reset"]:hover {
+    color: var(--darkcolor);
+    background: var(--ligthcolor);
+}
+.border-abajo {
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--darkcolor);
+}
+#inputdni {
+    margin-bottom: 30px;
+}
+
+/* inputs validaciones------------------------ */
+
+.inputvalidacion:valid {color: rgb(98, 255, 98);}
+.inputvalidacion:invalid {color: rgb(255, 56, 56);}
+.fondoinputinvalido {background: rgb(255, 56, 56);}
+
+input:focus, textarea:focus, select:focus {
+    color: var(--ligthcolor);
+    background: var(--darkcolor);
+}
+span {
+    font-size: 0.7em;
+}
+
