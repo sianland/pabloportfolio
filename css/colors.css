@@ -42,6 +42,7 @@ nav, footer, a {color: var(--colortext2);}
 
 nav, #about-me-text, #portfolio-images, #clients-info, footer {
     background: var(--darkcolor);
+    background: linear-gradient(50deg, var(--darkcolor), var(--darkercolor));
     box-shadow: var(--shadowdark);
 }
 .dark {
@@ -73,12 +74,18 @@ nav, #about-me-text, #portfolio-images, #clients-info, footer {
 }
 .text-third-title  {color: var(--colortext2);}
 
-#index-menu-about    {background: linear-gradient(70deg, var(--blue), var(--darkblue));}
+#index-menu-about    {background-color:var(--darkblue);}
+#index-menu-clients  {background-color: var(--darkorange);}
+#index-menu-coder    {background-color: var(--darkred);}
+#index-menu-designer {background-color: var(--darkgreen);}
+#index-menu-cv       {background-color: var(--darkyellow);}
+#index-menu-blog     {background-color: var(--darkpurple);}
+/* #index-menu-about    {background: linear-gradient(70deg, var(--blue), var(--darkblue));}
 #index-menu-clients  {background: linear-gradient(70deg, var(--orange), var(--darkorange));}
 #index-menu-coder    {background: linear-gradient(70deg, var(--red), var(--darkred));}
 #index-menu-designer {background: linear-gradient(70deg, var(--green), var(--darkgreen));}
 #index-menu-cv       {background: linear-gradient(70deg, var(--yellow), var(--darkyellow));}
-#index-menu-blog     {background: linear-gradient(70deg, var(--purple), var(--darkpurple));}
+#index-menu-blog     {background: linear-gradient(70deg, var(--purple), var(--darkpurple));} */
 
 /* ------------------- about me -------------------------------------------------- */
 
